@@ -1,238 +1,62 @@
-{
-    "beats": [
-        {
-            "title": "LUV",
-            "description": "LUV | Lithe x Don Toliver Type Beat",
-            "image": "img/LUV.webp",
-            "audio": "sounds/LUV.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/a5K4R_XcKb4?si=NQtclf3P2ixABH5W",
-                "beatstars": "https://bsta.rs/sNhzbe",
-                "airbit": "https://air.bi/WrhBJ",
-                "traktrain": ""
-            },
-            "isNew": true
-        },
-        {
-            "title": "Moonlight",
-            "description": "Moonlight | Don Toliver x Lil Tecca Type Beat",
-            "image": "img/Moonlight.webp",
-            "audio": "sounds/Moonlight.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/ya8w4EVlM7c?si=2GdWDhtIzTJEyRI9",
-                "beatstars": "https://bsta.rs/sMYN3P",
-                "airbit": "https://air.bi/QP7Aw",
-                "traktrain": ""
-            },
-            "isNew": false
-        },
-        {
-            "title": "Rattle Em",
-            "description": "[BEATSWITCH] Drake x Travis Scott Type Beat \"Rattle Em\"",
-            "image": "img/Rattle Em.webp",
-            "audio": "sounds/Rattle Em.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/fjGGLFGZPog",
-                "beatstars": "https://bsta.rs/QBsEDp",
-                "airbit": "https://air.bi/XR9z2",
-                "traktrain": "https://traktrain.com/t/1474386"
-            },
-            "isNew": false
-        },
-        {
-            "title": "Chill Bae",
-            "description": "Lil Uzi Vert Type Beat \"Chill Bae\"",
-            "image": "img/Chill Bae.webp",
-            "audio": "sounds/Chill Bae.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/dLEmL1zR7ig",
-                "beatstars": "https://bsta.rs/pFDg9y",
-                "airbit": "https://air.bi/FBGKX",
-                "traktrain": "https://traktrain.com/t/1472711"
-            },
-            "isNew": false
-        },
-        {
-            "title": "slid",
-            "description": "yeat type atmoshperic beat \"slid\"",
-            "image": "img/slid.webp",
-            "audio": "sounds/slid.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/fw08_eT6CiQ",
-                "beatstars": "https://bsta.rs/DtHYtp",
-                "airbit": "https://air.bi/D6icg",
-                "traktrain": "https://traktrain.com/t/1440875"
-            },
-            "isNew": false
-        },
-        {
-            "title": "Astro Vamp",
-            "description": "Opium Type Rage Beat \"Astro Vamp\"",
-            "image": "img/Astro Vamp.webp",
-            "audio": "sounds/Astro Vamp.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/Lmi91j7ecD4?si=m52F57p3WRPqadtH",
-                "beatstars": "https://bsta.rs/8cFkE",
-                "airbit": "https://air.bi/Jc67E",
-                "traktrain": "https://traktrain.com/t/1427828"
-            },
-            "isNew": false
-        },
-        {
-            "title": "aurex",
-            "description": "Future Type Beat \"aurex\"",
-            "image": "img/aurex.webp",
-            "audio": "sounds/aurex.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/Lmi91j7ecD4?si=m52F57p3WRPqadtH",
-                "beatstars": "https://bsta.rs/8cFkE",
-                "airbit": "https://air.bi/Jc67E",
-                "traktrain": "https://traktrain.com/t/1427828"
-            },
-            "isNew": false
-        },
-        {
-            "title": "INSANITY",
-            "description": "*GUITAR* X Playboi Carti Type Beat \"INSANITY\"",
-            "image": "img/insanity.webp",
-            "audio": "sounds/INSANITY.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/0neqNUmtsTM?si=WjAxrjO7dnPO4ujg",
-                "beatstars": "https://bsta.rs/pbONfm",
-                "airbit": "https://air.bi/AZGXN",
-                "traktrain": "https://traktrain.com/t/1413047"
-            },
-            "isNew": false
-        },
-        {
-            "title": "crashout",
-            "description": "playboi carti pop out type beat \"crashout\"",
-            "image": "img/crashout.webp",
-            "audio": "sounds/crashout.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/l493PiWep_s?si=jFLbebf4T-LuUYnI",
-                "beatstars": "https://bsta.rs/59Yy9w",
-                "airbit": "https://air.bi/UnKBi",
-                "traktrain": "https://traktrain.com/t/1405019"
-            },
-            "isNew": false
-        },
-        {
-            "title": "BEYOND",
-            "description": "Future Type Beat \"BEYOND\"",
-            "image": "img/beyond.webp",
-            "audio": "sounds/BEYOND.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/cQZALPvcn_k?si=iYFzViMJM8XuEoPT",
-                "beatstars": "https://bsta.rs/NXAcXA",
-                "airbit": "https://air.bi/y4DPu",
-                "traktrain": "https://traktrain.com/t/1398757"
-            },
-            "isNew": false
-        },
-        {
-            "title": "grind",
-            "description": "playboi carti type beat \"grind\" | pop out x c0caine nose",
-            "image": "img/grind.webp",
-            "audio": "sounds/grind.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/8XWNBt4uZ3k?si=-obTH3xIF5_cXT3d",
-                "beatstars": "https://bsta.rs/L9w65r",
-                "airbit": "https://air.bi/LkUbr",
-                "traktrain": "https://traktrain.com/t/1376323"
-            },
-            "isNew": false
-        },
-        {
-            "title": "FEAR",
-            "description": "F1LTHY x Sheck Wes - BEAST Type Beat \"FEAR\"",
-            "image": "img/fear.webp",
-            "audio": "sounds/FEAR.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/lCMkpyNe_vk?si=3_6-ziojCcf964gH",
-                "beatstars": "https://bsta.rs/JlIL4N",
-                "airbit": "https://air.bi/Chf20",
-                "traktrain": "https://traktrain.com/t/1376322"
-            },
-            "isNew": false
-        },
-        {
-            "title": "CASHBACK",
-            "description": "Playboi Carti, Cash Carti Type Beat \"CASHBACK\"",
-            "image": "img/CASHBACK.webp",
-            "audio": "sounds/CASHBACK.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/PzqxiNpizXE?si=pFHO-VDaKhQUFCYw",
-                "beatstars": "https://bsta.rs/FMVYN5",
-                "airbit": "https://air.bi/C5jBW",
-                "traktrain": "https://traktrain.com/t/1376320"
-            },
-            "isNew": false
-        },
-        {
-            "title": "BLINK",
-            "description": "Playboi Carti x Lil Uzi Vert Type Beat \"BLINK\"",
-            "image": "img/blink.webp",
-            "audio": "sounds/BLINK.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/UR5nwqx0HTQ?si=DzHgrfMBre793ZH-",
-                "beatstars": "https://bsta.rs/3mHAWE",
-                "airbit": "https://air.bi/VJtea",
-                "traktrain": "https://traktrain.com/t/1376321"
-            },
-            "isNew": false
-        },
-        {
-            "title": "apocalypse",
-            "description": "OsamaSon x Playboi Carti Type Rage Beat \"apocalypse\"",
-            "image": "img/apocalypse.webp",
-            "audio": "sounds/apocalypse.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/4tldf0vUxuc?si=024z2axqai881Fay",
-                "beatstars": "https://bsta.rs/sTWbE",
-                "airbit": "https://air.bi/Jc67E",
-                "traktrain": "https://traktrain.com/t/1376319"
-            },
-            "isNew": false
-        },
-        {
-            "title": "YOU",
-            "description": "21 Savage x Travis Scott Type Beat \"YOU\"",
-            "image": "img/you.webp",
-            "audio": "sounds/YOU.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/wR1mI-Zbh94?si=naCrCMv9QegephgB",
-                "beatstars": "https://bsta.rs/zN2zop",
-                "airbit": "https://air.bi/HT2fr",
-                "traktrain": "https://traktrain.com/t/1376318"
-            },
-            "isNew": false
-        },
-        {
-            "title": "PURE EVIL",
-            "description": "Playboi Carti x Future Type Beat \"PURE EVIL\"",
-            "image": "img/PURE_EVIL.webp",
-            "audio": "sounds/PURE EVIL.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/PzGSWg6OJ1k?si=g7Z71RGAJLTmia9R",
-                "beatstars": "https://bsta.rs/FNVIt",
-                "airbit": "https://air.bi/F0Rka",
-                "traktrain": "https://traktrain.com/t/1376314"
-            },
-            "isNew": false
-        },
-        {
-            "title": "808 PROBLEM",
-            "description": "Playboi Carti x Pluggnb Type Rage Beat \"808 PROBLEM\"",
-            "image": "img/808 PROBLEM.webp",
-            "audio": "sounds/808 PROBLEM.mp3",
-            "platforms": {
-                "youtube": "https://youtu.be/ABL8-gMWwFg?si=PDn43BNaugAJ3KB4",
-                "beatstars": "https://bsta.rs/nlwXSZ",
-                "airbit": "",
-                "traktrain": "https://traktrain.com/t/1376317"
-            },
-            "isNew": false
-        }
-    ]
-}
+[
+  {
+    "id": "war-hero",
+    "title": "War Hero",
+    "bpm": 146,
+    "key": "G#m",
+    "tags": ["Don Toliver", "NITROUS", "Type Beat"],
+    "price": 19.99,
+    "cover": "covers/war-hero.jpg",
+    "audio": "audio/war-hero.mp3",
+    "beatstarsUrl": "https://www.beatstars.com/cushprod",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "gratiot-ave",
+    "title": "Gratiot Ave",
+    "bpm": 96,
+    "key": "C#m",
+    "tags": ["Detroit", "Bounce", "Piano"],
+    "price": 29.99,
+    "cover": "",
+    "audio": "audio/gratiot-ave.mp3",
+    "beatstarsUrl": "https://www.beatstars.com/cushprod",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "no-signal",
+    "title": "No Signal",
+    "bpm": 160,
+    "key": "Bbm",
+    "tags": ["Rage", "Synth Lead", "Hyper"],
+    "price": 34.99,
+    "cover": "",
+    "audio": "audio/no-signal.mp3",
+    "beatstarsUrl": "https://www.beatstars.com/cushprod",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "ghost-mode",
+    "title": "Ghost Mode",
+    "bpm": 140,
+    "key": "Dm",
+    "tags": ["Dark Trap", "Choir", "Drill Hats"],
+    "price": 29.99,
+    "cover": "",
+    "audio": "audio/ghost-mode.mp3",
+    "beatstarsUrl": "https://www.beatstars.com/cushprod",
+    "date": "2026-11-21"
+  },
+  {
+    "id": "static-halo",
+    "title": "Static Halo",
+    "bpm": 150,
+    "key": "Am",
+    "tags": ["Rage", "Distorted 808", "Underground"],
+    "price": 34.99,
+    "cover": "",
+    "audio": "audio/static-halo.mp3",
+    "beatstarsUrl": "https://www.beatstars.com/cushprod",
+    "date": "2026-11-08"
+  }
+]
